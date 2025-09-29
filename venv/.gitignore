@@ -1,0 +1,43 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Editor/IDE config
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment/config files
+.env
+*.env
+
+# Log files
+*.log
+
+# Python package management
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution/build
+build/
+dist/
+*.egg-info/
+
+# pytest
+.cache/
+pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
